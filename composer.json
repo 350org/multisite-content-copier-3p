@@ -1,7 +1,7 @@
 {
   "name": "350org/multisite-content-copier-3p",
   "description": "Forked repository to store the Multisite Content Copier plugin from WPMU Dev",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "keywords": ["wordpress", "plugin"],
   "homepage": "https://github.com/350org/multisite-content-copier-3p",
   "authors": [
